@@ -184,11 +184,11 @@ Conquistar um **estágio em desenvolvimento de software** para aplicar na práti
 <!--STATS:START-->
 <div align="center">
 
-![Projetos públicos: 29](https://img.shields.io/badge/Projetos%20p%C3%BAblicos-29-1F6FEB?style=for-the-badge&logo=github&logoColor=white) ![Commits em 12 meses: 754](https://img.shields.io/badge/Commits%20em%2012%20meses-754-2EA44F?style=for-the-badge&logo=git&logoColor=white) ![Estrelas recebidas: 19](https://img.shields.io/badge/Estrelas%20recebidas-19-E3B341?style=for-the-badge&logo=github&logoColor=white)
+![Projetos públicos: 30](https://img.shields.io/badge/Projetos%20p%C3%BAblicos-30-1F6FEB?style=for-the-badge&logo=github&logoColor=white) ![Commits em 12 meses: 765](https://img.shields.io/badge/Commits%20em%2012%20meses-765-2EA44F?style=for-the-badge&logo=git&logoColor=white) ![Estrelas recebidas: 20](https://img.shields.io/badge/Estrelas%20recebidas-20-E3B341?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
-**Linguagens mais usadas (por quantidade de código):** ![TypeScript: 51%](https://img.shields.io/badge/TypeScript-51%25-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java: 16%](https://img.shields.io/badge/Java-16%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python: 9%](https://img.shields.io/badge/Python-9%25-3776AB?style=flat-square&logo=python&logoColor=white) ![PLpgSQL: 8%](https://img.shields.io/badge/PLpgSQL-8%25-555555?style=flat-square) ![JavaScript: 8%](https://img.shields.io/badge/JavaScript-8%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![GDScript: 3%](https://img.shields.io/badge/GDScript-3%25-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+**Linguagens mais usadas (por quantidade de código):** ![TypeScript: 50%](https://img.shields.io/badge/TypeScript-50%25-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java: 17%](https://img.shields.io/badge/Java-17%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python: 9%](https://img.shields.io/badge/Python-9%25-3776AB?style=flat-square&logo=python&logoColor=white) ![PLpgSQL: 8%](https://img.shields.io/badge/PLpgSQL-8%25-555555?style=flat-square) ![JavaScript: 8%](https://img.shields.io/badge/JavaScript-8%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![GDScript: 3%](https://img.shields.io/badge/GDScript-3%25-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 <!--STATS:END-->
 
 ---
