@@ -184,7 +184,7 @@ Conquistar um **estágio em desenvolvimento de software** para aplicar na práti
 <!--STATS:START-->
 <div align="center">
 
-![Projetos públicos: 30](https://img.shields.io/badge/Projetos%20p%C3%BAblicos-30-1F6FEB?style=for-the-badge&logo=github&logoColor=white) ![Commits em 12 meses: 765](https://img.shields.io/badge/Commits%20em%2012%20meses-765-2EA44F?style=for-the-badge&logo=git&logoColor=white) ![Estrelas recebidas: 20](https://img.shields.io/badge/Estrelas%20recebidas-20-E3B341?style=for-the-badge&logo=github&logoColor=white)
+![Projetos públicos: 30](https://img.shields.io/badge/Projetos%20p%C3%BAblicos-30-1F6FEB?style=for-the-badge&logo=github&logoColor=white) ![Commits em 12 meses: 765](https://img.shields.io/badge/Commits%20em%2012%20meses-765-2EA44F?style=for-the-badge&logo=git&logoColor=white) ![Estrelas recebidas: 22](https://img.shields.io/badge/Estrelas%20recebidas-22-E3B341?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
